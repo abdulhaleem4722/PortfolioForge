@@ -1,15 +1,16 @@
 import { Plus, Trash2 } from 'lucide-react'
 import usePortfolio from '../../hooks/usePortfolio'
 import FormField from './FormField'
+import ProjectImageUpload from './ProjectImageUpload'
 
 export default function ProjectsForm() {
   const { data, addItem, updateItem, removeItem } = usePortfolio()
 
   const handleAdd = () =>
-    addItem('projects', { title: '', description: '', link: '', tech: '' })
+    addItem('projects', { title: '', description: '', link: '', tech: '', image: '' })
 
   return (
-    <section className="p-6 rounded-2xl bgbg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+    <section className="p-6 rounded-2xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
       <div className="flex items-center justify-between">
         <h2 className="text-lg font-semibold text-slate-900 dark:text-white">Projects</h2>
         <button
@@ -23,7 +24,7 @@ export default function ProjectsForm() {
 
       {data.projects.length === 0 && (
         <p className="text-sm text-slate-500">
-          No projects added yet. Click "Add Project" to get started.
+          No projects added yet. Click &quot;Add Project&quot; to get started.
         </p>
       )}
 
@@ -33,7 +34,7 @@ export default function ProjectsForm() {
           className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700 space-y-3"
         >
           <div className="flex items-center justify-between">
-            <span className="text-sm font-medium text-slate-400">
+            <span className="text-sm font-medium text-slate-500">
               Project {index + 1}
             </span>
             <button
@@ -52,6 +53,7 @@ export default function ProjectsForm() {
             onChange={(v) => updateItem('projects', project.id, 'title', v)}
             placeholder="PortfolioForge"
           />
+          <ProjectImageUpload project={project} />
           <FormField
             label="Description"
             textarea

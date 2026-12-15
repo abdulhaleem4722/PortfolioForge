@@ -1,4 +1,11 @@
-export default function Avatar({ name, photo, className = '' }) {
+export default function Avatar({
+  name,
+  photo,
+  posX = 50,
+  posY = 50,
+  zoom = 1,
+  className = '',
+}) {
   const initials =
     (name || '')
       .trim()
@@ -9,7 +16,20 @@ export default function Avatar({ name, photo, className = '' }) {
       .toUpperCase() || 'PF'
 
   if (photo) {
-    return <img src={photo} alt={name || 'Profile'} className={`object-cover ${className}`} />
+    return (
+      <div className={`overflow-hidden ${className}`}>
+        <img
+          src={photo}
+          alt={name || 'Profile'}
+          className="h-full w-full object-cover"
+          style={{
+            objectPosition: `${posX}% ${posY}%`,
+            transform: `scale(${zoom})`,
+            transformOrigin: `${posX}% ${posY}%`,
+          }}
+        />
+      </div>
+    )
   }
 
   return (

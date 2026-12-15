@@ -1,3 +1,9 @@
+import PreviewCard from '../components/PreviewCard'
+
 export default function Preview() {
-  return <h1 className="text-3xl font-bold text-white p-8">Preview Page</h1>
+  return (
+    <main className="max-w-3xl mx-auto px-4 py-8">
+      <PreviewCard />
+    </main>
+  )
 }

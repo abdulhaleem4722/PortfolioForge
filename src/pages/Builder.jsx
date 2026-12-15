@@ -1,3 +1,4 @@
+import TemplateSwitcher from '../components/builder/TemplateSwitcher'
 import PersonalForm from '../components/builder/PersonalForm'
 import SkillsForm from '../components/builder/SkillsForm'
 import ProjectsForm from '../components/builder/ProjectsForm'
@@ -9,6 +10,7 @@ export default function Builder() {
     <main className="max-w-6xl mx-auto px-4 py-8 grid gap-8 lg:grid-cols-2">
       {/* Left: forms */}
       <div className="space-y-6">
+          <TemplateSwitcher />
         <PersonalForm />
         <SkillsForm />
         <ProjectsForm />

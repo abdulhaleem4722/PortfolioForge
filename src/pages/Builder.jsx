@@ -1,5 +1,6 @@
 import PersonalForm from '../components/builder/PersonalForm'
 import SkillsForm from '../components/builder/SkillsForm'
+import ProjectsForm from '../components/builder/ProjectsForm'
 import SocialForm from '../components/builder/SocialForm'
 import PreviewCard from '../components/PreviewCard'
 
@@ -10,6 +11,7 @@ export default function Builder() {
       <div className="space-y-6">
         <PersonalForm />
         <SkillsForm />
+        <ProjectsForm />
         <SocialForm />
       </div>
 

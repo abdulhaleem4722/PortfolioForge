@@ -39,7 +39,7 @@ export default function PersonalForm() {
         textarea
         value={data.about}
         onChange={setAbout}
-        placeholder="Apne baare mein chhota sa introduction likho..."
+        placeholder="Write a short professional summary about yourself..."
       />
     </section>
   )

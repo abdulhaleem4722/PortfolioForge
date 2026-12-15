@@ -23,7 +23,7 @@ export default function ProjectsForm() {
 
       {data.projects.length === 0 && (
         <p className="text-sm text-slate-500">
-          Abhi koi project nahi hai. "Add Project" dabao.
+          No projects added yet. Click "Add Project" to get started.
         </p>
       )}
 
@@ -57,10 +57,10 @@ export default function ProjectsForm() {
             textarea
             value={project.description}
             onChange={(v) => updateItem('projects', project.id, 'description', v)}
-            placeholder="Project ke baare mein 1-2 lines..."
+            placeholder="Briefly describe what this project does..."
           />
           <FormField
-            label="Tech Stack (comma se alag karo)"
+            label="Tech Stack (comma separated)"
             value={project.tech}
             onChange={(v) => updateItem('projects', project.id, 'tech', v)}
             placeholder="React, Tailwind, Node.js"

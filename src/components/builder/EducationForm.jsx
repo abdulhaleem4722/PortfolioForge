@@ -22,7 +22,7 @@ export default function EducationForm() {
       </div>
 
       {data.education.length === 0 && (
-        <p className="text-sm text-slate-500">Abhi koi education add nahi hui.</p>
+        <p className="text-sm text-slate-500">No education added yet..</p>
       )}
 
       {data.education.map((edu, index) => (

@@ -9,24 +9,33 @@ import PreviewCard from '../components/PreviewCard'
 
 export default function Builder() {
   return (
-    <main className="max-w-6xl mx-auto px-4 py-8 grid gap-8 lg:grid-cols-2">
-      {/* Left: forms */}
-      <div className="space-y-6">
-        <TemplateSwitcher />
-        <PersonalForm />
-        <SkillsForm />
-        <ProjectsForm />
-        <EducationForm />
-        <SocialForm />
-        <ResetButton />
+    <main className="max-w-6xl mx-auto px-4 py-8">
+      <div className="mb-8">
+        <h1 className="text-2xl font-bold">Portfolio Builder</h1>
+        <p className="mt-1 text-slate-600 dark:text-slate-400">
+          Fill in the sections below and watch your portfolio take shape in real time.
+        </p>
       </div>
 
-      {/* Right: live preview */}
-      <div className="lg:sticky lg:top-24 self-start">
-        <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">
-          Live Preview
-        </h2>
-        <PreviewCard />
+      <div className="grid gap-8 lg:grid-cols-2">
+        {/* Left: forms */}
+        <div className="space-y-6">
+          <TemplateSwitcher />
+          <PersonalForm />
+          <SkillsForm />
+          <ProjectsForm />
+          <EducationForm />
+          <SocialForm />
+          <ResetButton />
+        </div>
+
+        {/* Right: live preview */}
+        <div className="lg:sticky lg:top-24 self-start">
+          <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-500">
+            Live Preview
+          </h2>
+          <PreviewCard />
+        </div>
       </div>
     </main>
   )

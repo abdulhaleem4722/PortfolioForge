@@ -27,7 +27,7 @@ export default function SkillsForm() {
           value={input}
           onChange={(e) => setInput(e.target.value)}
           onKeyDown={handleKeyDown}
-          placeholder="e.g. React (Enter dabao)"
+          placeholder="e.g. React (press Enter to add)"
           className="flex-1 px-4 py-2.5 rounded-lg bg-white dark:bg-slate-800 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:border-indigo-400 transition"
         />
         <button
@@ -41,7 +41,7 @@ export default function SkillsForm() {
 
       <div className="flex flex-wrap gap-2">
         {data.skills.length === 0 && (
-          <p className="text-sm text-slate-500">Abhi koi skill add nahi hui.</p>
+          <p className="text-sm text-slate-500">No skills added yet.</p>
         )}
         {data.skills.map((skill) => (
           <span

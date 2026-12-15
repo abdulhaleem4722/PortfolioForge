@@ -2,15 +2,27 @@ import { Link } from 'react-router-dom'
 import { Sparkles, Eye, Palette, Save, ArrowRight } from 'lucide-react'
 
 const features = [
-  { icon: Eye, title: 'Live Preview', text: 'Form bharte jao aur portfolio saath saathbanta dekho.' },
-  { icon: Palette, title: '3 Templates', text: 'Minimal, Dark ya Colorful, ek click mein design badlo.' },
-  { icon: Save, title: 'Auto Save', text: 'Data browser mein save rehta hai, refresh par bhi nahi jata.' },
+  {
+    icon: Eye,
+    title: 'Real-time Preview',
+    text: 'See your portfolio update instantly as you fill in your details.',
+  },
+  {
+    icon: Palette,
+    title: 'Multiple Templates',
+    text: 'Choose between Minimal, Dark and Colorful designs with a single click.',
+  },
+  {
+    icon: Save,
+    title: 'Automatic Saving',
+    text: 'Your progress is stored in the browser, so you never lose your work.',
+  },
 ]
 
 const steps = [
-  'Apni details aur skills bharo',
-  'Projects aur education add karo',
-  'Template chuno aur portfolio ready',
+  { title: 'Add your details', text: 'Enter your profile, skills and social links.' },
+  { title: 'Showcase your work', text: 'Add projects and education to build credibility.' },
+  { title: 'Pick a template', text: 'Select a design and preview your final portfolio.' },
 ]
 
 export default function Home() {
@@ -22,19 +34,19 @@ export default function Home() {
           <Sparkles size={14} /> Developer Portfolio Builder
         </span>
         <h1 className="mt-6 text-4xl sm:text-6xl font-extrabold tracking-tight">
-          Apna portfolio banao <br />
-          <span className="text-indigo-500 dark:text-indigo-400">minutes mein</span>
+          Build a professional <br />
+          <span className="text-indigo-500 dark:text-indigo-400">developer portfolio</span>
         </h1>
         <p className="mt-5 text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
-          PortfolioForge se bina coding kiye ek professional developer portfolio banao
-          aur apne projects duniya ko dikhao.
+          PortfolioForge helps developers present their skills, projects and experience
+          through a clean, customizable portfolio, with no design work required.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Link
             to="/builder"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white font-semibold transition"
           >
-            Create Portfolio <ArrowRight size={18} />
+            Get Started <ArrowRight size={18} />
           </Link>
           <Link
             to="/preview"
@@ -62,22 +74,24 @@ export default function Home() {
       </section>
 
       {/* How it works */}
-      <section className="max-w-4xl mx-auto px-4 py-12">
-        <h2 className="text-2xl font-bold text-center">Kaise kaam karta hai</h2>
-        <div className="mt-8 grid gap-4 sm:grid-cols-3">
+      <section className="max-w-5xl mx-auto px-4 py-12">
+        <h2 className="text-2xl font-bold text-center">How it works</h2>
+        <div className="mt-8 grid gap-6 sm:grid-cols-3">
           {steps.map((s, i) => (
-            <div key={s} className="text-center">
+            <div key={s.title} className="text-center">
               <div className="mx-auto w-10 h-10 rounded-full bg-indigo-500 text-white font-bold flex items-center justify-center">
                 {i + 1}
               </div>
-              <p className="mt-3 text-slate-700 dark:text-slate-300">{s}</p>
+              <h3 className="mt-3 font-semibold">{s.title}</h3>
+              <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{s.text}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <footer className="py-8 text-center text-sm text-slate-500">
-        Built with React and Tailwind CSS
+      <footer className="mt-8 py-8 border-t border-slate-200 dark:border-slate-800 text-center text-sm text-slate-500">
+        <p>PortfolioForge · Web Technologies Lab Project</p>
+        <p className="mt-1">Developed by Abdul Haleem (24BSSW096) · Built with React and Tailwind CSS</p>
       </footer>
     </main>
   )

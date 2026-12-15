@@ -5,7 +5,7 @@ export default function ResetButton() {
   const { resetPortfolio } = usePortfolio()
 
   const handleReset = () => {
-    if (window.confirm('Saara portfolio data delete ho jayega. Pakka reset karna hai?')) {
+    if (window.confirm('This will permanently delete all your portfolio data. Do you want to continue?')) {
       resetPortfolio()
     }
   }

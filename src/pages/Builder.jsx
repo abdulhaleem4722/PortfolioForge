@@ -1,17 +1,21 @@
-import usePortfolio from '../hooks/usePortfolio'
+import PersonalForm from '../components/builder/PersonalForm'
+import PreviewCard from '../components/PreviewCard'
 
 export default function Builder() {
-  const { data, setPersonal } = usePortfolio()
-
   return (
-    <div className="p-8 max-w-xl">
-      <input
-        value={data.personal.name}
-        onChange={(e) => setPersonal('name', e.target.value)}
-        placeholder="Apna naam likho"
-        className="w-full px-4 py-2 rounded-lg bg-slate-800 text-white border border-slate-700"
-      />
-      <p className="mt-4 text-white">Live: {data.personal.name}</p>
-    </div>
+    <main className="max-w-6xl mx-auto px-4 py-8 grid gap-8 lg:grid-cols-2">
+      {/* Left: forms */}
+      <div className="space-y-6">
+        <PersonalForm />
+      </div>
+
+      {/* Right: live preview */}
+      <div className="lg:sticky lg:top-24 self-start">
+        <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">
+          Live Preview
+        </h2>
+        <PreviewCard />
+      </div>
+    </main>
   )
 }

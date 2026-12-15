@@ -1,0 +1,46 @@
+import usePortfolio from '../../hooks/usePortfolio'
+import FormField from './FormField'
+
+export default function PersonalForm() {
+  const { data, setPersonal, setAbout } = usePortfolio()
+  const { personal } = data
+
+  return (
+    <section className="p-6 rounded-2xl bg-slate-800/50 border border-slate-800 space-y-4">
+      <h2 className="text-lg font-semibold text-white">Personal Info</h2>
+
+      <FormField
+        label="Full Name"
+        value={personal.name}
+        onChange={(v) => setPersonal('name', v)}
+        placeholder="Abdul Haleem"
+      />
+      <FormField
+        label="Title / Role"
+        value={personal.title}
+        onChange={(v) => setPersonal('title', v)}
+        placeholder="Full Stack Developer"
+      />
+      <FormField
+        label="Email"
+        type="email"
+        value={personal.email}
+        onChange={(v) => setPersonal('email', v)}
+        placeholder="you@example.com"
+      />
+      <FormField
+        label="Location"
+        value={personal.location}
+        onChange={(v) => setPersonal('location', v)}
+        placeholder="Hyderabad, Pakistan"
+      />
+      <FormField
+        label="About Me"
+        textarea
+        value={data.about}
+        onChange={setAbout}
+        placeholder="Apne baare mein chhota sa introduction likho..."
+      />
+    </section>
+  )
+}

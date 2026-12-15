@@ -3,7 +3,7 @@ import DarkTemplate from './DarkTemplate'
 import ColorfulTemplate from './ColorfulTemplate'
 
 export const templates = {
-  minimal: { label: 'Minimal', component: MinimalTemplate },
-  dark: { label: 'Dark', component: DarkTemplate },
-  colorful: { label: 'Colorful', component: ColorfulTemplate },
+  minimal: { label: 'Modern', component: MinimalTemplate },
+  dark: { label: 'Developer', component: DarkTemplate },
+  colorful: { label: 'Executive', component: ColorfulTemplate },
 }

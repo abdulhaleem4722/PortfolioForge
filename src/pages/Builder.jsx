@@ -6,6 +6,7 @@ import EducationForm from '../components/builder/EducationForm'
 import SocialForm from '../components/builder/SocialForm'
 import ResetButton from '../components/builder/ResetButton'
 import PreviewCard from '../components/PreviewCard'
+import DownloadButton from '../components/DownloadButton'
 
 export default function Builder() {
   return (
@@ -31,9 +32,12 @@ export default function Builder() {
 
         {/* Right: live preview */}
         <div className="lg:sticky lg:top-24 self-start">
-          <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-500">
-            Live Preview
-          </h2>
+          <div className="mb-3 flex items-center justify-between">
+            <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-500">
+              Live Preview
+            </h2>
+            <DownloadButton />
+          </div>
           <PreviewCard />
         </div>
       </div>

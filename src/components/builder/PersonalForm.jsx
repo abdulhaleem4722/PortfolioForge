@@ -1,5 +1,6 @@
 import usePortfolio from '../../hooks/usePortfolio'
 import FormField from './FormField'
+import PhotoUpload from './PhotoUpload'
 
 export default function PersonalForm() {
   const { data, setPersonal, setAbout } = usePortfolio()
@@ -8,6 +9,7 @@ export default function PersonalForm() {
   return (
     <section className="p-6 rounded-2xl bgbg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
       <h2 className="text-lg font-semibold text-slate-900 dark:text-white">Personal Info</h2>
+      <PhotoUpload />
 
       <FormField
         label="Full Name"

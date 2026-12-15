@@ -7,6 +7,7 @@ import SocialForm from '../components/builder/SocialForm'
 import ResetButton from '../components/builder/ResetButton'
 import PreviewCard from '../components/PreviewCard'
 import DownloadButton from '../components/DownloadButton'
+import ExperienceForm from '../components/builder/ExperienceForm'
 
 export default function Builder() {
   return (
@@ -25,6 +26,7 @@ export default function Builder() {
           <PersonalForm />
           <SkillsForm />
           <ProjectsForm />
+          <ExperienceForm />
           <EducationForm />
           <SocialForm />
           <ResetButton />
@@ -38,7 +40,7 @@ export default function Builder() {
             </h2>
             <DownloadButton />
           </div>
-          <PreviewCard />
+          <PreviewCard embedded />
         </div>
       </div>
     </main>

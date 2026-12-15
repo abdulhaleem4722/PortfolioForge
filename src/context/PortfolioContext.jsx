@@ -9,6 +9,7 @@ const initialData = {
   skills: [],
   projects: [],
   education: [],
+  experience: [],   
   social: { github: '', linkedin: '', twitter: '' },
   template: 'minimal',
   theme: 'light',
@@ -42,10 +43,11 @@ export function PortfolioProvider({ children }) {
   const removeSkill = (skill) =>
     setData((d) => ({ ...d, skills: d.skills.filter((s) => s !== skill) }))
 
-  // Projects and Education (dono list wale hain, isliye generic helpers)
-  const addItem = (section, item) =>
-    setData((d) => ({ ...d, [section]: [...d[section], { id: newId(), ...item }] }))
-
+ const addItem = (section, item) =>
+  setData((d) => ({
+    ...d,
+    [section]: [...(d[section] || []), { id: newId(), ...item }],
+  }))
   const updateItem = (section, id, field, value) =>
     setData((d) => ({
       ...d,

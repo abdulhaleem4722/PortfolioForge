@@ -21,7 +21,7 @@ export default function PersonalForm() {
         label="Title / Role"
         value={personal.title}
         onChange={(v) => setPersonal('title', v)}
-        placeholder="Full Stack Developer"
+       placeholder="Full Stack Developer, UI Designer"
       />
       <FormField
         label="Email"

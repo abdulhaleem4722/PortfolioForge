@@ -1,7 +1,7 @@
 import { splitTech, getLinks } from '../../utils/helpers'
 
 export default function ColorfulTemplate({ data }) {
-  const { personal, about, skills, projects, social } = data
+const { personal, about, skills, projects, education, social } = data
   const links = getLinks(social)
 
   return (
@@ -54,6 +54,23 @@ export default function ColorfulTemplate({ data }) {
             </div>
           </>
         )}
+
+
+ {education.length > 0 && (
+  <>
+    <h2 className="mt-6 text-lg font-bold text-purple-600">Education</h2>
+    <div className="mt-2 space-y-3">
+      {education.map((e) => (
+        <div key={e.id} className="pl-3 border-l-4 border-fuchsia-400">
+          <h3 className="font-bold">{e.degree || 'Degree'}</h3>
+          <p className="text-sm text-slate-600">
+            {[e.school, e.year].filter(Boolean).join(' • ')}
+          </p>
+        </div>
+      ))}
+    </div>
+  </>
+)}
 
         {links.length > 0 && (
           <>

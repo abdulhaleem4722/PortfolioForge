@@ -1,7 +1,7 @@
 import { splitTech, getLinks } from '../../utils/helpers'
 
 export default function DarkTemplate({ data }) {
-  const { personal, about, skills, projects, social } = data
+const { personal, about, skills, projects, education, social } = data
   const links = getLinks(social)
 
   return (
@@ -52,6 +52,22 @@ export default function DarkTemplate({ data }) {
         </>
       )}
 
+
+{education.length > 0 && (
+  <>
+    <h2 className="mt-8 text-emerald-400 font-mono text-sm">// education</h2>
+    <div className="mt-2 space-y-3">
+      {education.map((e) => (
+        <div key={e.id}>
+          <h3 className="font-semibold text-white">{e.degree || 'Degree'}</h3>
+          <p className="text-sm text-slate-400 font-mono">
+            {[e.school, e.year].filter(Boolean).join(' | ')}
+          </p>
+        </div>
+      ))}
+    </div>
+  </>
+)}
       {links.length > 0 && (
         <>
           <h2 className="mt-8 text-emerald-400 font-mono text-sm">// links</h2>

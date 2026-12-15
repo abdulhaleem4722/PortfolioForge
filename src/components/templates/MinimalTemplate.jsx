@@ -1,7 +1,7 @@
 import { splitTech, getLinks } from '../../utils/helpers'
 
 export default function MinimalTemplate({ data }) {
-  const { personal, about, skills, projects, social } = data
+const { personal, about, skills, projects, education, social } = data
   const links = getLinks(social)
 
   return (
@@ -52,6 +52,21 @@ export default function MinimalTemplate({ data }) {
         </>
       )}
 
+{education.length > 0 && (
+  <>
+    <h2 className="mt-6 text-sm font-semibold uppercase tracking-wide text-slate-400">Education</h2>
+    <div className="mt-2 space-y-3">
+      {education.map((e) => (
+        <div key={e.id}>
+          <h3 className="font-semibold">{e.degree || 'Degree'}</h3>
+          <p className="text-sm text-slate-600">
+            {[e.school, e.year].filter(Boolean).join(' • ')}
+          </p>
+        </div>
+      ))}
+    </div>
+  </>
+)}
       {links.length > 0 && (
         <>
           <h2 className="mt-6 text-sm font-semibold uppercase tracking-wide text-slate-400">Links</h2>

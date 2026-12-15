@@ -6,8 +6,8 @@ export default function PersonalForm() {
   const { personal } = data
 
   return (
-    <section className="p-6 rounded-2xl bg-slate-800/50 border border-slate-800 space-y-4">
-      <h2 className="text-lg font-semibold text-white">Personal Info</h2>
+    <section className="p-6 rounded-2xl bgbg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+      <h2 className="text-lg font-semibold text-slate-900 dark:text-white">Personal Info</h2>
 
       <FormField
         label="Full Name"

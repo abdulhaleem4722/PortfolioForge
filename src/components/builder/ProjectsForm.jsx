@@ -9,9 +9,9 @@ export default function ProjectsForm() {
     addItem('projects', { title: '', description: '', link: '', tech: '' })
 
   return (
-    <section className="p-6 rounded-2xl bg-slate-800/50 border border-slate-800 space-y-4">
+    <section className="p-6 rounded-2xl bgbg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
       <div className="flex items-center justify-between">
-        <h2 className="text-lg font-semibold text-white">Projects</h2>
+        <h2 className="text-lg font-semibold text-slate-900 dark:text-white">Projects</h2>
         <button
           type="button"
           onClick={handleAdd}
@@ -30,7 +30,7 @@ export default function ProjectsForm() {
       {data.projects.map((project, index) => (
         <div
           key={project.id}
-          className="p-4 rounded-xl bg-slate-900/60 border border-slate-700 space-y-3"
+          className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700 space-y-3"
         >
           <div className="flex items-center justify-between">
             <span className="text-sm font-medium text-slate-400">

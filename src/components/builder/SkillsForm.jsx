@@ -19,8 +19,8 @@ export default function SkillsForm() {
   }
 
   return (
-    <section className="p-6 rounded-2xl bg-slate-800/50 border border-slate-800 space-y-4">
-      <h2 className="text-lg font-semibold text-white">Skills</h2>
+    <section className="p-6 rounded-2xl bgbg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+      <h2 className="text-lg font-semibold text-slate-900 dark:text-white">Skills</h2>
 
       <div className="flex gap-2">
         <input
@@ -28,7 +28,7 @@ export default function SkillsForm() {
           onChange={(e) => setInput(e.target.value)}
           onKeyDown={handleKeyDown}
           placeholder="e.g. React (Enter dabao)"
-          className="flex-1 px-4 py-2.5 rounded-lg bg-slate-800 text-white border border-slate-700 placeholder-slate-500 focus:outline-none focus:border-indigo-400 transition"
+          className="flex-1 px-4 py-2.5 rounded-lg bg-white dark:bg-slate-800 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:border-indigo-400 transition"
         />
         <button
           type="button"
@@ -46,7 +46,7 @@ export default function SkillsForm() {
         {data.skills.map((skill) => (
           <span
             key={skill}
-            className="inline-flex items-center gap-1.5 pl-3 pr-2 py-1 rounded-full bg-indigo-500/15 text-indigo-300 text-sm"
+            className="inline-flex items-center gap-1.5 pl-3 pr-2 py-1 rounded-full bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 text-sm"
           >
             {skill}
             <button

@@ -1,9 +1,18 @@
+import { Routes, Route } from 'react-router-dom'
+import Navbar from './components/Navbar'
+import Home from './pages/Home'
+import Builder from './pages/Builder'
+import Preview from './pages/Preview'
+
 export default function App() {
   return (
-    <div className="min-h-screen bg-slate-900 flex items-center justify-center">
-      <h1 className="text-4xl font-bold text-white">
-        Portfolio<span className="text-indigo-400">Forge</span>
-      </h1>
+    <div className="min-h-screen bg-slate-900">
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/builder" element={<Builder />} />
+        <Route path="/preview" element={<Preview />} />
+      </Routes>
     </div>
   )
 }

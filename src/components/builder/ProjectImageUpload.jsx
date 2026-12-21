@@ -56,7 +56,7 @@ export default function ProjectImageUpload({ project }) {
           className="flex w-full flex-col items-center gap-1.5 rounded-lg border-2 border-dashed border-slate-300 py-6 text-sm text-slate-500 transition hover:border-indigo-400 hover:text-indigo-500 dark:border-slate-700"
         >
           <ImagePlus size={22} />
-          Upload screenshot
+          Upload Picture
         </button>
       )}
 

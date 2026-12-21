@@ -84,7 +84,7 @@ function ContactForm({ email, theme }) {
       </button>
       {!email && (
         <p className={`text-xs ${theme.subtle}`}>
-          Add an email in the builder to enable this form.
+          Add  email in the builder to enable this form.
         </p>
       )}
     </form>
